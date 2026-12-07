@@ -46,7 +46,7 @@ To bypass legacy SSL/browser limitations on older iOS versions and route streams
 
 ### 1. Prepare the Host PC
 1. Download `server.py` and `stremio-ipad.html` from this repository and place both files in the **same folder**.
-2. start the 'server.py' file in the path
+2. start the `server.py` file in the path
 3.Open on iPad / iPhone
 4. Connect your iPad or iPhone to the same Wi-Fi network as your PC.
 5. Open Safari and type the exact address shown in the terminal, with nothing after the port number (e.g., http://192.168.0.10:8000).
