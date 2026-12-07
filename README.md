@@ -49,3 +49,19 @@ To bypass legacy SSL/browser limitations on older iOS versions and route streams
 2. Open your terminal/command prompt inside that folder and start the local server:
    ```bash
    python server.py
+   
+   2. Open on iPad / iPhone
+1. Connect your iPad or iPhone to the same Wi-Fi network as your PC.
+2. Open Safari and type the exact address shown in the terminal, with nothing after the port number (e.g., http://192.168.0.10:8000).
+3. If you opened an older version before, close the Safari tab completely and open a new one so it doesn't load a cached version.
+4. (Optional) Tap Share -> Add to Home Screen in Safari to use it like a full-screen app.
+📖 How to Use (Step-by-Step)
+1. Home (Início): Opens with a large featured banner at the top and rows of posters below.
+2. Search (Busca): Tap Busca, type a movie or show name, and tap Buscar. Two rows will appear: Filmes (Movies) and Séries (Series).
+3. Connect Account (Ajustes): Go to Ajustes, enter your Stremio email and password, and tap Entrar. You should see "Pronto: X addon(s) de stream encontrados". (If it shows 0, make sure FrostStream or another compatible stream addon is installed on your Stremio account).
+4. Video Options (Opções para assistir): Open a movie. Below the synopsis, the "Opções para assistir" section will display available streams (such as FrostStream links). (If it shows "Nenhum stream encontrado", try testing with another popular title).
+5. Playback: Tap one of the stream options. The native iOS player will open and start the video (loading may take a few seconds).
+6. Series: Open a TV series, choose a season, tap an episode, and select one of the available stream options.
+7. Continue Watching (Continuar assistindo): Watch a title for about 2 minutes, close the player, and return to Início — the title will appear in the "Continuar assistindo" row with a progress bar.
+8. My List (Minha lista): Open any title, tap + Minha lista, and check the Lista tab to see your saved titles.
+9. Subtitles: Customize subtitle styling directly through the subtitle customization options while watching.
