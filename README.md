@@ -55,7 +55,7 @@ To bypass legacy SSL/browser limitations on older iOS versions and route streams
 2. Open Safari and type the exact address shown in the terminal, with nothing after the port number (e.g., http://192.168.0.10:8000).
 3. If you opened an older version before, close the Safari tab completely and open a new one so it doesn't load a cached version.
 4. (Optional) Tap Share -> Add to Home Screen in Safari to use it like a full-screen app.
-📖 How to Use (Step-by-Step)
+## 📖 How to Use (Step-by-Step)
 1. Home (Início): Opens with a large featured banner at the top and rows of posters below.
 2. Search (Busca): Tap Busca, type a movie or show name, and tap Buscar. Two rows will appear: Filmes (Movies) and Séries (Series).
 3. Connect Account (Ajustes): Go to Ajustes, enter your Stremio email and password, and tap Entrar. You should see "Pronto: X addon(s) de stream encontrados". (If it shows 0, make sure FrostStream or another compatible stream addon is installed on your Stremio account).
