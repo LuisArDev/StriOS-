@@ -46,15 +46,12 @@ To bypass legacy SSL/browser limitations on older iOS versions and route streams
 
 ### 1. Prepare the Host PC
 1. Download `server.py` and `stremio-ipad.html` from this repository and place both files in the **same folder**.
-2. Open your terminal/command prompt inside that folder and start the local server:
-   ```bash
-   python server.py
-   
-   2. Open on iPad / iPhone
-1. Connect your iPad or iPhone to the same Wi-Fi network as your PC.
-2. Open Safari and type the exact address shown in the terminal, with nothing after the port number (e.g., http://192.168.0.10:8000).
-3. If you opened an older version before, close the Safari tab completely and open a new one so it doesn't load a cached version.
+2. start the 'server.py' file in the path
+3.Open on iPad / iPhone
+4. Connect your iPad or iPhone to the same Wi-Fi network as your PC.
+5. Open Safari and type the exact address shown in the terminal, with nothing after the port number (e.g., http://192.168.0.10:8000).
 4. (Optional) Tap Share -> Add to Home Screen in Safari to use it like a full-screen app.
+
 ## 📖 How to Use (Step-by-Step)
 1. Home (Início): Opens with a large featured banner at the top and rows of posters below.
 2. Search (Busca): Tap Busca, type a movie or show name, and tap Buscar. Two rows will appear: Filmes (Movies) and Séries (Series).
